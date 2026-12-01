@@ -31,4 +31,8 @@ class DashboardController extends Controller
             'activeGallery'
         ));
     }
+
+    public function creat_buku(){
+
+    }
 }
